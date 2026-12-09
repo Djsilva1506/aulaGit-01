@@ -1,0 +1,15 @@
+[
+ {"id":"l01","who":"narr","scene":"intro","text":"Essa é a Capivinha e a mamãe dela. E hoje, na cozinha, deu ruim!"},
+ {"id":"l02","who":"mom","scene":"cry","text":"Ai, ai, ai! Essa cebola tá me fazendo chorar de novo!"},
+ {"id":"l03","who":"mom","scene":"cut","text":"E eu ainda quase cortei o dedo! Assim não dá!"},
+ {"id":"l04","who":"cap","scene":"idea","text":"Calma, mamãe! Eu tenho a solução perfeita!"},
+ {"id":"l05","who":"narr","scene":"reveal","text":"E a Capivinha trouxe o mini processador manual!"},
+ {"id":"l06","who":"cap","scene":"howto","text":"É só colocar a cebola, tampar e puxar a cordinha!"},
+ {"id":"l07","who":"narr","scene":"pull","text":"Uma, duas, três puxadas... e pronto!"},
+ {"id":"l08","who":"mom","scene":"wow","text":"Uau! Picou tudinho em segundos! E sem nenhuma lágrima!"},
+ {"id":"l09","who":"narr","scene":"benefits","text":"Pica cebola, alho, tomate e cenoura. Não precisa de energia, e é super fácil de lavar!"},
+ {"id":"l10","who":"cap","scene":"happy","text":"Agora a mamãe cozinha feliz, e eu ajudo também!"},
+ {"id":"l11","who":"narr","scene":"question","text":"E você? Também chora cortando cebola? Conta aqui nos comentários!"},
+ {"id":"l12","who":"narr","scene":"cta","text":"Curte, comenta, segue a página e clica no link da bio pra garantir o seu!"},
+ {"id":"l13","who":"cap","scene":"bye","text":"Tchau, tchau!"}
+]
