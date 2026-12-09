@@ -1,0 +1,17 @@
+[
+ {"id":"l01","who":"narr","scene":"hook","text":"Socorro! Fez quarenta graus na casa da Capivinha!"},
+ {"id":"l02","who":"cap","scene":"icecream","text":"Mamãe! Meu sorvete derreteu todinho!"},
+ {"id":"l03","who":"mom","scene":"fan","text":"E esse ventilador só joga vento quente, filha!"},
+ {"id":"l04","who":"narr","scene":"fridge","text":"Aí a Capivinha teve uma ideia... nada boa!"},
+ {"id":"l05","who":"mom","scene":"scold","text":"Filha! Sai já da geladeira!"},
+ {"id":"l06","who":"cap","scene":"idea","text":"Tá bom! Então olha a solução de verdade!"},
+ {"id":"l07","who":"narr","scene":"reveal","text":"O Climatizador de Ar! Refresca e umidifica o ambiente!"},
+ {"id":"l08","who":"cap","scene":"demo","text":"É só colocar água e gelo, ligar, e sentir o ventinho gelado!"},
+ {"id":"l09","who":"mom","scene":"wow","text":"Ai, que delícia! Parece até que eu tô na praia!"},
+ {"id":"l10","who":"narr","scene":"beforeafter","text":"Antes: calor, suor e noite sem dormir. Depois: ar fresquinho na casa toda!"},
+ {"id":"l11","who":"narr","scene":"benefits","text":"Tem rodinhas, controle remoto, timer, e é super econômico!"},
+ {"id":"l12","who":"cap","scene":"night","text":"Agora a gente dorme fresquinha a noite toda!"},
+ {"id":"l13","who":"narr","scene":"question","text":"E aí, quantos graus tá fazendo na sua cidade? Comenta aqui!"},
+ {"id":"l14","who":"narr","scene":"cta","text":"Curte, comenta eu quero, segue a página e clica no link da bio pra garantir o seu!"},
+ {"id":"l15","who":"cap","scene":"bye","text":"Tchau, tchau! Fica fresquinho aí!"}
+]
