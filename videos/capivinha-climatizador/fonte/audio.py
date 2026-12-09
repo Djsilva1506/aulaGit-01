@@ -29,17 +29,20 @@ while t<T:
         if n and bar%8>=4: add(mus,pluck(nf(n),b*.9,.09),t+k*b/2)
     # light percussion
     for k in range(4):
-        hat=np.random.RandomState(k).randn(int(.04*SR))*np.exp(-tt(.04)*120)*.05; add(mus,hat,t+k*b+b/2)
+        pass
         kick=np.sin(2*np.pi*(60+80*np.exp(-tt(.15)*30))*tt(.15))*np.exp(-tt(.15)*20)*.35
         if k%2==0: add(mus,kick,t+k*b)
     t+=4*b;bar+=1
 # --- sfx
 def pop(): x=tt(.12);return np.sin(2*np.pi*(300+900*x/.12)*x)*np.exp(-x*30)*.5
 def whoosh(d=.45):
+    x=tt(d);f=300+900*(x/d);ph=2*np.pi*np.cumsum(f)/SR
+    return np.sin(ph)*np.sin(np.pi*x/d)**2*.18
+def _old_whoosh(d=.45):
     x=tt(d);n=np.random.RandomState(1).randn(len(x));
     k=np.linspace(0.02,.3,len(x));y=np.zeros_like(n);acc=0
     for i in range(len(n)): acc+=k[i]*(n[i]-acc);y[i]=acc
-    return y*np.sin(np.pi*x/d)*1.2
+    return y*np.sin(np.pi*x/d)**2*.55
 def ding(f=1320):x=tt(1.2);return (np.sin(2*np.pi*f*x)+.5*np.sin(2*np.pi*f*2.01*x))*np.exp(-x*4)*.35
 def zip_(d=.35):x=tt(d);return np.sign(np.sin(2*np.pi*(40+20*np.sin(x*30))*x*6))*np.exp(-x*3)*.08*np.sin(np.pi*x/d)
 def chime():
@@ -48,26 +51,37 @@ def chime():
         p=ding(nf(n)); s[int(i*.09*SR):int(i*.09*SR)+len(p)]+=p[:len(s)-int(i*.09*SR)]*.6
     return s
 def boing():x=tt(.4);return np.sin(2*np.pi*(200+150*np.sin(x*40)*np.exp(-x*5))*x)*np.exp(-x*6)*.4
-def chop():x=tt(.08);return np.random.RandomState(3).randn(len(x))*np.exp(-x*60)*.4
+def chop():x=tt(.08);return np.sin(2*np.pi*220*x)*np.exp(-x*60)*.4
 L={l["scene"]:l for l in TL["lines"]}
 def kt(l,w):
     i=l["text"].lower().find(w.lower()); return 0 if i<0 else i/len(l["text"])*l["dur"]*.95
 def splash():
+    out=np.zeros(int(.5*SR))
+    for i in range(5):
+        p=plop()*.6; o=int(i*.06*SR); out[o:o+len(p)]+=p[:len(out)-o]
+    return out
+def _old_splash():
     x=tt(.5);n=np.random.RandomState(7).randn(len(x));y=np.zeros_like(n);a=0
     for i in range(len(n)): a+=.25*(n[i]-a);y[i]=a
     return y*np.exp(-x*7)*1.6
 def spray(d=.35):
+    return breeze(d)*.6
+def _old_spray(d=.35):
     x=tt(d);n=np.random.RandomState(5).randn(len(x));return (n-np.concatenate([[0],n[:-1]]))*.12*np.sin(np.pi*x/d)
 def squeak():x=tt(.5);return np.sin(2*np.pi*(900+500*np.sin(x*18))*x)*np.exp(-x*3)*.25
 def step():x=tt(.06);return np.sin(2*np.pi*120*x)*np.exp(-x*60)*.4
 def wind(d=1.5,a=.5):
+    return breeze(min(d,1.2))*a*.6
+def _old_wind(d=1.5,a=.5):
     x=tt(d);n=np.random.RandomState(11).randn(len(x));y=np.zeros_like(n);acc=0
     for i in range(len(n)): acc+=.06*(n[i]-acc);y[i]=acc
     return y*a*4*np.minimum(1,x/.3)*np.minimum(1,(d-x)/.3)
-def hum(d=1.0):x=tt(d);return (np.sin(2*np.pi*90*x)+.4*np.sin(2*np.pi*180*x))*.06
+def hum(d=1.0):return np.zeros(int(d*SR))
+def breeze(d=1.0):
+    x=tt(d);f=700+500*np.sin(np.pi*x/d);ph=2*np.pi*np.cumsum(f)/SR
+    return np.sin(ph)*np.sin(np.pi*x/d)**2*.12+np.sin(ph*1.5)*np.sin(np.pi*x/d)**2*.05
 def plop():x=tt(.25);return np.sin(2*np.pi*(500-1600*x)*x)*np.exp(-x*14)*.6
 add(sfx,pop(),0.3)
-for k in range(8): add(sfx,ding(600+k*120),0.8+k*.35,.15)
 ic=L["icecream"]; add(sfx,plop(),ic["start"]+2.05,1.2); add(sfx,boing(),ic["start"]+2.1,.6)
 f=L["fan"]; add(sfx,hum(f["dur"]+.3),f["start"],1); add(sfx,wind(f["dur"],.4),f["start"])
 fr=L["fridge"]; add(sfx,whoosh(.4),fr["start"],.7); add(sfx,wind(2.0,.35),fr["start"]+.3); add(sfx,pop(),fr["start"]+.9)
@@ -91,8 +105,14 @@ add(sfx,boing(),L["bye"]["start"])
 # duck music under voice
 env=np.abs(voice); k=int(.25*SR); sm=np.convolve(env,np.ones(k)/k,mode='same')
 duck=1-0.55*np.clip(sm*12,0,1)
-mix=voice*1.0+mus*duck*0.55+sfx*0.55
+def lp(x,a=.35):
+    y=np.empty_like(x);acc=0.0
+    for i in range(len(x)): acc+=a*(x[i]-acc);y[i]=acc
+    return y
+mus=lp(mus,.3); sfx=lp(sfx,.5)
+duck=1-0.7*np.clip(sm*12,0,1)
+mix=voice*1.0+mus*duck*0.38+sfx*0.32
 fade=np.ones(N);fl=int(1.5*SR);fade[-fl:]=np.linspace(1,0,fl);mix*=fade
-mix=mix[:int(T*SR)]; mix=mix/max(1e-6,np.max(np.abs(mix)))*0.92
+mix=mix[:int(T*SR)]; mix=mix/max(1e-6,np.max(np.abs(mix)))*0.75
 w=wave.open("mix.wav","wb");w.setnchannels(1);w.setsampwidth(2);w.setframerate(SR);w.writeframes((mix*32767).astype(np.int16).tobytes());w.close()
 print("ok",T)
