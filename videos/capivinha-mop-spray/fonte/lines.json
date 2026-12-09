@@ -1,0 +1,17 @@
+[
+ {"id":"l01","who":"narr","scene":"hook","text":"Olha a confusão que aconteceu na casa da Capivinha!"},
+ {"id":"l02","who":"cap","scene":"spill","text":"Ops! Mamãe, derrubei o suco no chão!"},
+ {"id":"l03","who":"mom","scene":"bucket","text":"De novo, filha? Lá vou eu buscar o balde e o pano..."},
+ {"id":"l04","who":"mom","scene":"back","text":"Ai, minhas costas! E o chão ficou todo molhado!"},
+ {"id":"l05","who":"narr","scene":"slip","text":"E a mamãe quase escorregou!"},
+ {"id":"l06","who":"cap","scene":"idea","text":"Mamãe, chega de sofrer! Olha o que eu achei!"},
+ {"id":"l07","who":"narr","scene":"reveal","text":"O Mop Spray! Com reservatório de água e spray no cabo!"},
+ {"id":"l08","who":"cap","scene":"demo","text":"É só encher, apertar o gatilho e passar! Sem balde e sem se abaixar!"},
+ {"id":"l09","who":"mom","scene":"wow","text":"Nossa! Limpou rapidinho e o chão secou na hora!"},
+ {"id":"l10","who":"narr","scene":"beforeafter","text":"Antes: balde pesado e dor nas costas. Depois: chão limpinho em minutos!"},
+ {"id":"l11","who":"narr","scene":"benefits","text":"O refil de microfibra é lavável, gira trezentos e sessenta graus e alcança até embaixo do sofá!"},
+ {"id":"l12","who":"cap","scene":"happy","text":"Agora até eu ajudo a limpar a casa!"},
+ {"id":"l13","who":"narr","scene":"question","text":"E você? Ainda limpa o chão com balde e pano? Responde aqui nos comentários!"},
+ {"id":"l14","who":"narr","scene":"cta","text":"Curte, comenta eu quero, segue a página e clica no link da bio pra garantir o seu!"},
+ {"id":"l15","who":"cap","scene":"bye","text":"Tchau, tchau! Até o próximo vídeo!"}
+]
