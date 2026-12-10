@@ -1,0 +1,18 @@
+[
+ {"id":"l01","who":"narr","scene":"title","text":"Episódio três: a Capivinha e o monstro do escuro!"},
+ {"id":"l02","who":"narr","scene":"night","text":"Era meia-noite, e a Capivinha ouviu um barulho estranho..."},
+ {"id":"l03","who":"cap","scene":"monster","text":"Mamãe! Tem um monstro no meu quarto!"},
+ {"id":"l04","who":"mom","scene":"light","text":"Calma, filha! Vou acender a luz!"},
+ {"id":"l05","who":"cap","scene":"bright","text":"Ai! Muito forte, mamãe! Assim eu não durmo!"},
+ {"id":"l06","who":"mom","scene":"surprise","text":"Então eu tenho uma surpresa pra você..."},
+ {"id":"l07","who":"narr","scene":"reveal","text":"O Projetor de Galáxia! Ele transforma o quarto num céu de estrelas!"},
+ {"id":"l08","who":"cap","scene":"galaxy","text":"Uau! O meu quarto virou o espaço!"},
+ {"id":"l09","who":"narr","scene":"unmask","text":"E olha só quem era o monstro..."},
+ {"id":"l10","who":"cap","scene":"teddy","text":"Era só o meu ursinho! Que bobinha!"},
+ {"id":"l11","who":"narr","scene":"benefits","text":"Ele tem várias cores, deixa o quarto aconchegante, e ajuda a dormir tranquilinho!"},
+ {"id":"l12","who":"cap","scene":"sleep","text":"Boa noite, mamãe... boa noite, estrelinhas..."},
+ {"id":"l13","who":"narr","scene":"question","text":"E você? Tinha medo do escuro quando era criança? Comenta aqui!"},
+ {"id":"l14","who":"narr","scene":"teaser","text":"Mas na noite seguinte... alguém bateu na janela da Capivinha!"},
+ {"id":"l15","who":"narr","scene":"cta","text":"Segue a página pra não perder o próximo episódio, curte, comenta eu quero, e o projetor tá no link da bio!"},
+ {"id":"l16","who":"cap","scene":"bye","text":"Tchau, tchau! Bons sonhos!"}
+]
