@@ -1,0 +1,14 @@
+[
+ {"id":"l01","who":"narr","scene":"hook","text":"Essa caixa apareceu na porta da Capivinha... e ninguém sabe quem mandou!"},
+ {"id":"l02","who":"cap","scene":"door","text":"Uma caixa... com o meu nome?!"},
+ {"id":"l03","who":"cap","scene":"note","text":"Só abra quando a lua aparecer... e vai mudar a sua vida!"},
+ {"id":"l04","who":"mom","scene":"mom","text":"Nada de abrir antes da hora, mocinha!"},
+ {"id":"l05","who":"narr","scene":"detective","text":"Mas a curiosidade da Capivinha só aumentava..."},
+ {"id":"l06","who":"narr","scene":"pause","text":"Pausa o vídeo e comenta: o que você acha que tem na caixa?"},
+ {"id":"l07","who":"cap","scene":"signals","text":"Mamãe! A caixa tá mandando sinais!"},
+ {"id":"l08","who":"narr","scene":"wink","text":"Será que a mamãe sabe de alguma coisa?"},
+ {"id":"l09","who":"narr","scene":"countdown","text":"A lua apareceu... chegou a hora! Três... dois... um..."},
+ {"id":"l10","who":"cap","scene":"open","text":"Mamãe... você não vai acreditar no que tem aqui dentro!"},
+ {"id":"l11","who":"narr","scene":"cta","text":"Quer ver a parte dois? Segue a página pra não perder, curte se ficou curioso, comenta seu palpite, e o segredo tá no link da bio!"},
+ {"id":"l12","who":"cap","scene":"bye","text":"Shhh... é segredo!"}
+]
