@@ -1,0 +1,14 @@
+[
+ {"id":"l01","who":"narr","scene":"recap","text":"No episódio anterior, a Capivinha ganhou uma caixa misteriosa... e agora, finalmente, vamos descobrir o que tem dentro!"},
+ {"id":"l02","who":"cap","scene":"reveal","text":"Um ventilador portátil! Mamãe, eu amei!"},
+ {"id":"l03","who":"mom","scene":"secret","text":"Fui eu que mandei, filha! Pra você nunca mais passar calor!"},
+ {"id":"l04","who":"cap","scene":"demo","text":"É só apertar o botão e sai um ventinho gostoso!"},
+ {"id":"l05","who":"narr","scene":"leave","text":"E agora a Capivinha leva o ventinho pra onde quiser!"},
+ {"id":"l06","who":"cap","scene":"places","text":"Na escola, no parque, e até na praia!"},
+ {"id":"l07","who":"narr","scene":"benefits","text":"Ele é levinho, cabe na bolsa, é recarregável e tem três velocidades!"},
+ {"id":"l08","who":"mom","scene":"steal","text":"Filha... me empresta só um pouquinho?"},
+ {"id":"l09","who":"cap","scene":"steal2","text":"Mamãe! Pede o seu no link da bio!"},
+ {"id":"l10","who":"narr","scene":"question","text":"E você? Pra onde levaria o seu ventilador portátil? Comenta aqui!"},
+ {"id":"l11","who":"narr","scene":"cta","text":"Curte, comenta eu quero, segue a página pra ver a próxima aventura, e clica no link da bio pra garantir o seu!"},
+ {"id":"l12","who":"cap","scene":"bye","text":"Tchau, tchau! Até a próxima aventura!"}
+]
