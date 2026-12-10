@@ -1,0 +1,18 @@
+[
+ {"id":"l01","who":"narr","scene":"recap","text":"No episódio anterior, alguém bateu na janela da Capivinha..."},
+ {"id":"l02","who":"narr","scene":"title","text":"Episódio quatro: o gatinho perdido!"},
+ {"id":"l03","who":"cap","scene":"window","text":"Mamãe! Tem um gatinho na janela! Ele tá tremendo de frio!"},
+ {"id":"l04","who":"mom","scene":"towel","text":"Coitadinho! Vem cá, pequenininho!"},
+ {"id":"l05","who":"narr","scene":"adopt","text":"Ele não tinha casa... então ganhou uma família, e um nome: Pipoca!"},
+ {"id":"l06","who":"cap","scene":"welcome","text":"Pipoca! Bem-vindo à família!"},
+ {"id":"l07","who":"mom","scene":"hairy","text":"Filha! Tem pelo de gato no sofá, na roupa, em tudo!"},
+ {"id":"l08","who":"cap","scene":"idea","text":"Calma, mamãe! Eu sei o que usar!"},
+ {"id":"l09","who":"narr","scene":"reveal","text":"A Escova Removedora de Pelos! É só passar, e os pelos somem!"},
+ {"id":"l10","who":"cap","scene":"demo","text":"Vai e volta... e prontinho! Sofá limpinho!"},
+ {"id":"l11","who":"narr","scene":"benefits","text":"Ela junta os pelos num compartimento, é só abrir e jogar fora, e não precisa de refil!"},
+ {"id":"l12","who":"mom","scene":"happy","text":"Agora sim! Pode subir no sofá, Pipoca!"},
+ {"id":"l13","who":"narr","scene":"question","text":"E você? Tem bichinho em casa? Comenta o nome dele aqui!"},
+ {"id":"l14","who":"narr","scene":"teaser","text":"No próximo episódio... o Pipoca vai aprontar uma bagunça!"},
+ {"id":"l15","who":"narr","scene":"cta","text":"Segue a página pra não perder, curte, comenta eu quero, e a escova tá no link da bio!"},
+ {"id":"l16","who":"cap","scene":"bye","text":"Tchau, tchau! Diz tchau, Pipoca!"}
+]
