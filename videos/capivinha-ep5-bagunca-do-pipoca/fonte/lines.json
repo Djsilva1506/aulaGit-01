@@ -1,0 +1,18 @@
+[
+ {"id":"l01","who":"narr","scene":"recap","text":"No episódio anterior, o Pipoca aprontou alguma coisa na sala..."},
+ {"id":"l02","who":"narr","scene":"title","text":"Episódio cinco: a bagunça do Pipoca!"},
+ {"id":"l03","who":"mom","scene":"morning","text":"Gente! Que bagunça é essa?!"},
+ {"id":"l04","who":"cap","scene":"camintro","text":"Vamos ver a câmera, mamãe!"},
+ {"id":"l05","who":"narr","scene":"cctv","text":"De madrugada... o Pipoca derrubou o vaso, correu na terra, e espalhou papel pela casa toda!"},
+ {"id":"l06","who":"cap","scene":"busted","text":"Pipoca! Foi você?"},
+ {"id":"l07","who":"mom","scene":"tired","text":"Os caquinhos eu já juntei com cuidado. Mas e essa terra toda?"},
+ {"id":"l08","who":"cap","scene":"idea","text":"Deixa comigo, mamãe!"},
+ {"id":"l09","who":"narr","scene":"reveal","text":"O Aspirador Portátil Sem Fio! Pequeno, leve, e cabe na mão!"},
+ {"id":"l10","who":"cap","scene":"demo","text":"Liga... e vruuum! Sumiu tudinho!"},
+ {"id":"l11","who":"narr","scene":"benefits","text":"Ele é recarregável, aspira terra, farelo e pelo de bichinho, e vai em qualquer cantinho!"},
+ {"id":"l12","who":"mom","scene":"happy","text":"Que maravilha! A casa tá brilhando!"},
+ {"id":"l13","who":"narr","scene":"question","text":"E o seu bichinho? Já aprontou alguma? Conta aqui nos comentários!"},
+ {"id":"l14","who":"narr","scene":"teaser","text":"No próximo episódio... uma festa surpresa!"},
+ {"id":"l15","who":"narr","scene":"cta","text":"Segue a página pra não perder, curte, comenta eu quero, e o aspirador tá no link da bio!"},
+ {"id":"l16","who":"cap","scene":"bye","text":"Tchau, tchau! Até o próximo episódio!"}
+]
