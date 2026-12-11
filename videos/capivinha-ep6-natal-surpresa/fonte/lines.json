@@ -1,0 +1,17 @@
+[
+ {"id":"l01","who":"narr","scene":"recap","text":"No episódio anterior... alguém estava preparando uma festa surpresa!"},
+ {"id":"l02","who":"narr","scene":"title","text":"Episódio seis: o Natal surpresa!"},
+ {"id":"l03","who":"cap","scene":"plan","text":"Pipoca, a mamãe saiu! Vamos fazer uma festa de Natal surpresa pra ela!"},
+ {"id":"l04","who":"narr","scene":"tangle","text":"Mas o pisca-pisca velho tava todo embolado... e o Pipoca se enrolou nele!"},
+ {"id":"l05","who":"cap","scene":"worry","text":"Ah não! E agora? A mamãe já tá chegando!"},
+ {"id":"l06","who":"narr","scene":"reveal","text":"Ainda bem que tinha um cordão de luzinhas de LED novinho! É só desenrolar e ligar!"},
+ {"id":"l07","who":"cap","scene":"decorate","text":"Uma volta na árvore, outra na janela... prontinho!"},
+ {"id":"l08","who":"narr","scene":"benefits","text":"A luz de LED é colorida, tem vários modos de piscar, e deixa a casa com cara de Natal!"},
+ {"id":"l09","who":"narr","scene":"arrive","text":"A mamãe chegou! Apaga tudo... três, dois, um..."},
+ {"id":"l10","who":"cap","scene":"surprise","text":"Surpresa! Feliz Natal, mamãe!"},
+ {"id":"l11","who":"mom","scene":"happy","text":"Que lindo, filha! É o Natal mais bonito da minha vida!"},
+ {"id":"l12","who":"narr","scene":"question","text":"E você? Qual cor de luzinha você mais gosta? Comenta aqui!"},
+ {"id":"l13","who":"narr","scene":"teaser","text":"No próximo episódio... quem deixou esse presente na porta?"},
+ {"id":"l14","who":"narr","scene":"cta","text":"Segue a página pra não perder, curte, comenta eu quero, e as luzinhas tão no link da bio!"},
+ {"id":"l15","who":"cap","scene":"bye","text":"Feliz Natal! Tchau, tchau!"}
+]
