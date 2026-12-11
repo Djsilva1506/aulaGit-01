@@ -1,0 +1,20 @@
+[
+ {"id":"l01","who":"narr","scene":"recap","text":"No episódio anterior... alguém deixou um presente na porta!"},
+ {"id":"l02","who":"narr","scene":"title","text":"Episódio sete: o presente misterioso!"},
+ {"id":"l03","who":"cap","scene":"door","text":"Mamãe! Tem um presente aqui! E umas pegadas gigantes na neve!"},
+ {"id":"l04","who":"mom","scene":"card","text":"O cartão diz: só abram quando descobrirem quem eu sou!"},
+ {"id":"l05","who":"narr","scene":"detective","text":"Então a Capivinha virou detetive, e seguiu as pegadas!"},
+ {"id":"l06","who":"cap","scene":"clues","text":"Pegadas grandes... farelo de biscoito... e lã roxa!"},
+ {"id":"l07","who":"narr","scene":"behind","text":"As pegadas terminavam atrás da árvore... e era..."},
+ {"id":"l08","who":"cap","scene":"vovo","text":"Vovó?! Era você?!"},
+ {"id":"l09","who":"vovo","scene":"open","text":"Surpresa, minha netinha! Agora pode abrir o presente!"},
+ {"id":"l10","who":"narr","scene":"reveal","text":"Uma Mini Impressora Portátil! Imprime direto do celular, e não precisa de tinta!"},
+ {"id":"l11","who":"cap","scene":"demo","text":"Escolhe a foto, aperta imprimir... e olha! Saiu a nossa foto!"},
+ {"id":"l12","who":"narr","scene":"benefits","text":"Ela cabe no bolso, conecta no celular, e imprime fotos, etiquetas, e até listinha de compras!"},
+ {"id":"l13","who":"mom","scene":"album","text":"Que presente lindo! Agora as nossas memórias ficam pra sempre!"},
+ {"id":"l14","who":"narr","scene":"question","text":"Marca aqui alguém que você quer abraçar nesse Natal!"},
+ {"id":"l15","who":"narr","scene":"teaser","text":"No próximo episódio... o Ano Novo da Capivinha! E um pedido muito especial..."},
+ {"id":"l16","who":"narr","scene":"cta","text":"Segue a página pra não perder, curte, comenta eu quero, e a impressora tá no link da bio!"},
+ {"id":"l17","who":"cap","scene":"bye","text":"Tchau, tchau! Manda um beijo, vovó!"},
+ {"id":"l18","who":"vovo","scene":"bye","text":"Beijinho!"}
+]
