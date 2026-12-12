@@ -1,0 +1,19 @@
+[
+ {"id":"l01","who":"cap","scene":"hook","text":"Mamãe! A mala tá se mexendo sozinha!"},
+ {"id":"l02","who":"narr","scene":"pop","text":"Vocês acertaram nos comentários! Era o Pipoca!"},
+ {"id":"l03","who":"narr","scene":"title","text":"Episódio nove: o segredo do fundo do mar!"},
+ {"id":"l04","who":"cap","scene":"film","text":"Eu quero filmar os peixinhos lá no fundo do mar!"},
+ {"id":"l05","who":"mom","scene":"warn","text":"Cuidado, filha! Celular e água do mar não combinam!"},
+ {"id":"l06","who":"narr","scene":"wave","text":"E aí veio uma onda gigante... e quase!"},
+ {"id":"l07","who":"vovo","scene":"vovo","text":"Ainda bem que a vovó trouxe isso aqui!"},
+ {"id":"l08","who":"narr","scene":"reveal","text":"Uma Capinha à Prova d'Água pro celular!"},
+ {"id":"l09","who":"cap","scene":"demo","text":"Coloca o celular, fecha bem fechadinho... e pode mergulhar!"},
+ {"id":"l10","who":"narr","scene":"benefits","text":"Dá pra mexer na tela por dentro, tem cordinha pra pendurar, e protege da água e da areia!"},
+ {"id":"l11","who":"narr","scene":"under","text":"E lá no fundo do mar... olha quantos peixinhos!"},
+ {"id":"l12","who":"cap","scene":"under","text":"Uma tartaruga! Oi, tartaruguinha!"},
+ {"id":"l13","who":"narr","scene":"pipoca","text":"E o Pipoca? Ficou na boia, de óculos escuros, vigiando tudo!"},
+ {"id":"l14","who":"narr","scene":"challenge","text":"Desafio! Quantos peixinhos apareceram no fundo do mar? Comenta o número, e marca um amigo pra ver quem acerta!"},
+ {"id":"l15","who":"narr","scene":"teaser","text":"No próximo episódio... uma garrafa com um mapa do tesouro! E a resposta do desafio!"},
+ {"id":"l16","who":"narr","scene":"cta","text":"Segue a página pra ver a resposta, curte, comenta eu quero, e a capinha tá no link da bio!"},
+ {"id":"l17","who":"cap","scene":"bye","text":"Tchau, tchau! Beijo de praia!"}
+]
