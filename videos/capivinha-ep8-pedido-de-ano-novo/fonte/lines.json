@@ -1,0 +1,140 @@
+[
+ {
+  "id": "l01",
+  "who": "narr",
+  "scene": "hook",
+  "text": "Faltava uma hora pro Ano Novo... e o Pipoca tava tremendo de medo!"
+ },
+ {
+  "id": "l02",
+  "who": "narr",
+  "scene": "title",
+  "text": "Episódio oito: o pedido de Ano Novo!"
+ },
+ {
+  "id": "l03",
+  "who": "cap",
+  "scene": "boom",
+  "text": "Pipoca! Calma, é só barulho de fogos! Vem cá!"
+ },
+ {
+  "id": "l04",
+  "who": "vovo",
+  "scene": "ears",
+  "text": "Os bichinhos escutam muito mais alto que a gente, minha netinha."
+ },
+ {
+  "id": "l05",
+  "who": "cap",
+  "scene": "wish",
+  "text": "Então o meu pedido de Ano Novo é uma virada sem barulho, pro Pipoca ficar feliz!"
+ },
+ {
+  "id": "l06",
+  "who": "mom",
+  "scene": "idea",
+  "text": "Fecha a janela, que eu tenho uma surpresa!"
+ },
+ {
+  "id": "l07",
+  "who": "narr",
+  "scene": "reveal",
+  "text": "Uma Máquina de Bolhas com luzinhas de LED!"
+ },
+ {
+  "id": "l08",
+  "who": "cap",
+  "scene": "demo",
+  "text": "Coloca o líquido, aperta o botão... e uau! Chuva de bolhas coloridas!"
+ },
+ {
+  "id": "l09",
+  "who": "narr",
+  "scene": "benefits",
+  "text": "Liga com um botão, solta um montão de bolhas, e ainda tem luz colorida!"
+ },
+ {
+  "id": "l10",
+  "who": "narr",
+  "scene": "pipoca",
+  "text": "E o Pipoca saiu do esconderijo pra caçar bolhinhas!"
+ },
+ {
+  "id": "l11",
+  "who": "narr",
+  "scene": "count",
+  "text": "Agora, conta junto comigo!"
+ },
+ {
+  "id": "l12a",
+  "who": "cap",
+  "scene": "count",
+  "text": "Cinco!"
+ },
+ {
+  "id": "l12b",
+  "who": "cap",
+  "scene": "count",
+  "text": "Quatro!"
+ },
+ {
+  "id": "l12c",
+  "who": "cap",
+  "scene": "count",
+  "text": "Três!"
+ },
+ {
+  "id": "l12d",
+  "who": "cap",
+  "scene": "count",
+  "text": "Dois!"
+ },
+ {
+  "id": "l12e",
+  "who": "cap",
+  "scene": "count",
+  "text": "Um!"
+ },
+ {
+  "id": "l13",
+  "who": "mom",
+  "scene": "newyear",
+  "text": "Feliz Ano Novo!"
+ },
+ {
+  "id": "l14",
+  "who": "cap",
+  "scene": "newyear",
+  "text": "Meu pedido se realizou! Feliz dois mil e vinte e sete, Pipoca!"
+ },
+ {
+  "id": "l15",
+  "who": "narr",
+  "scene": "question",
+  "text": "E o seu pet? Tem medo de fogos? Conta aqui nos comentários!"
+ },
+ {
+  "id": "l16",
+  "who": "narr",
+  "scene": "share",
+  "text": "E manda esse vídeo pra quem tem bichinho em casa!"
+ },
+ {
+  "id": "l17",
+  "who": "narr",
+  "scene": "teaser",
+  "text": "No próximo episódio... a Capivinha vai pra praia! Mas alguém se escondeu na mala..."
+ },
+ {
+  "id": "l18",
+  "who": "narr",
+  "scene": "cta",
+  "text": "Segue a página pra não perder, curte, comenta eu quero, e a máquina de bolhas tá no link da bio!"
+ },
+ {
+  "id": "l19",
+  "who": "cap",
+  "scene": "bye",
+  "text": "Feliz Ano Novo! Tchau, tchau!"
+ }
+]
