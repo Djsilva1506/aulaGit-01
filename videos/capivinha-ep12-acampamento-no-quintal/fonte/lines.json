@@ -1,0 +1,21 @@
+[
+{"id":"l01","who":"narr","scene":"hook","text":"Tem alguma coisa nessa moita... Quem será? Chuta nos comentários antes de ver!"},
+{"id":"l02","who":"narr","scene":"title","text":"Episódio doze: o acampamento no quintal!"},
+{"id":"l03","who":"cap","scene":"setup","text":"Mamãe! A barraca tá pronta! Hoje a gente vai dormir no quintal!"},
+{"id":"l04","who":"vovo","scene":"vovo","text":"E a vovó trouxe marshmallow e chocolate quente!"},
+{"id":"l05","who":"narr","scene":"night","text":"Mas quando a noite chegou... a moita começou a mexer!"},
+{"id":"l06","who":"cap","scene":"scared","text":"Mamãe! Tem dois olhinhos brilhando ali!"},
+{"id":"l07","who":"narr","scene":"dark","text":"A lanterninha velha piscou... piscou... e apagou!"},
+{"id":"l08","who":"mom","scene":"calm","text":"Calma, filha! Eu trouxe o lampião!"},
+{"id":"l09","who":"narr","scene":"reveal","text":"Um Lampião de LED Recarregável! Um clique... e o quintal inteiro acendeu!"},
+{"id":"l10","who":"cap","scene":"tatu","text":"Olha! É um tatuzinho! Ele tá perdido!"},
+{"id":"l11","who":"vovo","scene":"help","text":"Coitadinho! Vamos ajudar ele a achar a mamãe!"},
+{"id":"l12","who":"narr","scene":"search","text":"Com o lampião na mão, a família seguiu as pegadinhas..."},
+{"id":"l13","who":"narr","scene":"found","text":"E lá no buraquinho do muro... a mamãe tatu!"},
+{"id":"l14","who":"narr","scene":"roll","text":"E o Pipoca tentou virar bolinha igual ao tatu... não deu muito certo!"},
+{"id":"l15","who":"narr","scene":"benefits","text":"Ele recarrega no USB, tem alça pra pendurar e salva até na falta de luz!"},
+{"id":"l16","who":"narr","scene":"question","text":"E aí, você acertou quem tava na moita? Se acertou, comenta TATU aqui embaixo!"},
+{"id":"l17","who":"narr","scene":"teaser","text":"No próximo episódio... dia de piscina! Mas o Pipoca morre de medo de água..."},
+{"id":"l18","who":"narr","scene":"cta","text":"Segue a página pra não perder, curte, comenta eu quero, e o lampião tá no link da bio!"},
+{"id":"l19","who":"cap","scene":"bye","text":"Boa noite, coleguinhas!"}
+]
