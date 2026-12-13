@@ -1,0 +1,20 @@
+[
+ {"id":"l01","who":"narr","scene":"hook","text":"Eram sete ou oito peixinhos? A resposta tá no final do vídeo!"},
+ {"id":"l02","who":"narr","scene":"title","text":"Episódio dez: o mapa do tesouro!"},
+ {"id":"l03","who":"cap","scene":"map","text":"Mamãe! Tem um mapa do tesouro dentro da garrafa!"},
+ {"id":"l04","who":"mom","scene":"blank","text":"Mas o meio do mapa tá em branco... cadê o caminho?"},
+ {"id":"l05","who":"vovo","scene":"vovo","text":"Isso é tinta invisível! Só aparece com uma luz especial!"},
+ {"id":"l06","who":"narr","scene":"reveal","text":"Uma Lanterna Ultravioleta! Ela revela o que tá escondido!"},
+ {"id":"l07","who":"cap","scene":"demo","text":"Apaga a luz, liga a lanterna... e olha! O caminho apareceu brilhando!"},
+ {"id":"l08","who":"narr","scene":"walk","text":"E a família seguiu o caminho secreto, até o coqueiro..."},
+ {"id":"l09","who":"cap","scene":"dig","text":"É aqui no X! Vamos cavar!"},
+ {"id":"l10","who":"narr","scene":"chest","text":"E lá embaixo da areia... um baú do tesouro!"},
+ {"id":"l11","who":"cap","scene":"coins","text":"Moedas de chocolate! E um bilhete: o maior tesouro é a família!"},
+ {"id":"l12","who":"narr","scene":"stain","text":"E em casa, a lanterna descobriu outro segredo... as manchinhas do Pipoca no tapete!"},
+ {"id":"l13","who":"narr","scene":"benefits","text":"Ela mostra manchas de xixi de pet, ajuda a conferir dinheiro, e é pequenininha!"},
+ {"id":"l14","who":"narr","scene":"answer","text":"E a resposta do desafio... eram oito peixinhos! Um tava escondido atrás do coral!"},
+ {"id":"l15","who":"narr","scene":"question","text":"E aí, você acertou? Comenta aqui: acertei ou errei!"},
+ {"id":"l16","who":"narr","scene":"teaser","text":"No próximo episódio... a volta às aulas! E o Pipoca quer ir junto pra escola..."},
+ {"id":"l17","who":"narr","scene":"cta","text":"Segue a página pra não perder, curte, comenta eu quero, e a lanterna tá no link da bio!"},
+ {"id":"l18","who":"cap","scene":"bye","text":"Tchau, tchau, piratinhas!"}
+]
