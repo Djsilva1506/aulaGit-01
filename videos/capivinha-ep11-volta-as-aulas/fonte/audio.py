@@ -155,12 +155,11 @@ def samba(bpm=104):
             if j==2 and k%2: add(buf,(np.sin(2*np.pi*58*tt(.4))*np.exp(-tt(.4)*7)*.5).astype(np.float32),tj)
         t+=b;k+=1
     return buf
-sam=samba()+party*.5+melody([(79,.5),(81,.5),(79,.5),(76,.5),(72,1),(74,.5),(76,.5),(77,.5),(76,.5),(74,.5),(72,.5),(74,2)],104*2,.07)
 cnt=F["hook"]["start"]+kt(F["hook"],"valendo")+.25
 mus=(susp*gate(0,cnt+3,.2)*.8+mel*gate(S("title"),S("sneak"),.3)+sneaky*gate(S("sneak"),S("arrive"),.3)*.9+mel*gate(S("arrive"),S("chaos"),.3)*.85
      +party*gate(S("chaos"),S("panic"),.3)*.7+susp*gate(S("panic"),S("calm"),.3)*.8+lull*gate(S("calm"),S("reveal"),.3)+party*gate(S("reveal"),S("search"),.3)*.75
      +susp*gate(S("search"),S("found"),.3)*.6+party*gate(S("found"),S("benefits"),.3)*.85+chords*gate(S("benefits"),S("question"),.3)*.9
-     +mel*gate(S("question"),S("teaser"),.3)*.8+sam*gate(S("teaser"),S("cta"),.3)*.9+mel*gate(S("cta"),T+1,.4)*.9)
+     +mel*gate(S("question"),S("teaser"),.3)*.8+lull*gate(S("teaser"),S("cta"),.3)*.7+susp*gate(S("teaser")+F["teaser"]["dur"]*.55,S("cta"),.3)*.6+mel*gate(S("cta"),T+1,.4)*.9)
 hk=F["hook"];add(sfx,pop(),.6,.8);add(sfx,ding(nf(84),.6,.25),.7);add(sfx,whoosh(.4),hk["start"]+kt(hk,"ache"),.5)
 for k in range(int(cnt*2)+1,int((cnt+3)*2)): add(sfx,tick(),k/2,.5)
 for i in range(3): add(sfx,beep(880,.18),cnt+i,1.0);add(sfx,pop(),cnt+i,.5)
@@ -192,12 +191,18 @@ for w in ("coleira","mochila","chaveiro","apita"): add(sfx,whoosh(.35),bn["start
 for k in range(3): add(sfx,beep(1320,.1),bn["start"]+kt(bn,"apita")+.4+k*.2,.4)
 q=F["question"];[add(sfx,pop(),q["start"]+o) for o in (0,1.0,1.3,1.6)];add(sfx,pop(),q["start"]+kt(q,"comenta"),1.0)
 [add(sfx,tick(),q["start"]+.2+k*.5,.3) for k in range(6)]
-ts=F["teaser"];add(sfx,whoosh(.6),ts["start"]-.2,.6);add(sfx,shimmer(1.6,.35),ts["start"]+.3);[add(sfx,boing(),ts["start"]+.8+k*1.2,.3) for k in range(3)]
+ts=F["teaser"];add(sfx,whoosh(.6),ts["start"]-.2,.6);add(sfx,shimmer(1.6,.25),ts["start"]+.3)
+def hoot(f=380):x=tt(.5);return np.sin(2*np.pi*f*(1-.08*x)*x)*np.sin(np.pi*x/.5)**2*.18
+for k in range(3): add(sfx,hoot(),ts["start"]+.9+k*1.9,.8);add(sfx,hoot(330),ts["start"]+1.3+k*1.9,.7)
+km=ts["start"]+kt(ts,"moita")
+for k in range(int(ts["dur"]/2.2)+2):
+    tk=ts["start"]+k*2.2
+    for j in range(4): add(sfx,boop(j%2==0,.12),tk+j*.18,.45)
 add(sfx,stinger(),ts["start"]+ts["dur"]*.86+.2,.8)
 ct=F["cta"]
 for wd in ("segue","curte","comenta","link"): add(sfx,pop(),ct["start"]+kt(ct,wd)); add(sfx,ding(1568,.8,.3),ct["start"]+kt(ct,wd)+.45)
 add(sfx,pop(),ct["start"]+kt(ct,"link")+.9);add(sfx,ding(1760,.8,.25),ct["start"]+kt(ct,"link")+1.3)
-lst=TL["lines"][-1];add(sfx,doorbell(),lst["start"],.5);add(sfx,meow(.5,640,.4),lst["start"]+lst["dur"]+.2)
+lst=TL["lines"][-1];add(sfx,doorbell(),lst["start"],.5);lpT=lst["start"]+lst["dur"]+.9;add(sfx,whoosh(.45),lpT-.25,.7);add(sfx,pop(),lpT,.7);add(sfx,ding(nf(84),.6,.22),lpT+.1);add(sfx,meow(.5,640,.4),lst["start"]+lst["dur"]+.2)
 def lp(x,a):
     y=np.empty_like(x);acc=0.0
     for i in range(len(x)): acc+=a*(x[i]-acc);y[i]=acc

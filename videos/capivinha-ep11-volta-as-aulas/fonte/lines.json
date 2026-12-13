@@ -1,110 +1,110 @@
 [
-{
-"id": "l01",
-"who": "narr",
-"scene": "hook",
-"text": "Desafio! Ache o Pipoca nessa sala em três segundos! Valendo!"
-},
-{
-"id": "l02",
-"who": "narr",
-"scene": "title",
-"text": "Episódio onze: a volta às aulas!"
-},
-{
-"id": "l03",
-"who": "cap",
-"scene": "morning",
-"text": "Mamãe! Hoje é meu primeiro dia na escola nova!"
-},
-{
-"id": "l04",
-"who": "narr",
-"scene": "sneak",
-"text": "Mas enquanto ela escovava os dentes... alguém entrou escondido na mochila!"
-},
-{
-"id": "l05",
-"who": "cap",
-"scene": "arrive",
-"text": "Uau, que escola linda! Bom dia, professora!"
-},
-{
-"id": "l06",
-"who": "prof",
-"scene": "class",
-"text": "Bom dia, Capivinha! Pode abrir a mochila e pegar o caderno!"
-},
-{
-"id": "l07",
-"who": "narr",
-"scene": "chaos",
-"text": "Mas quando ela abriu a mochila... o Pipoca pulou e saiu correndo!"
-},
-{
-"id": "l08",
-"who": "cap",
-"scene": "panic",
-"text": "Ai não! Cadê o Pipoca? A escola é enorme!"
-},
-{
-"id": "l09",
-"who": "mom",
-"scene": "calm",
-"text": "Calma, filha! Eu coloquei um localizador na coleira dele!"
-},
-{
-"id": "l10",
-"who": "narr",
-"scene": "reveal",
-"text": "Um Localizador Bluetooth! Aperta no celular... e ele apita!"
-},
-{
-"id": "l11",
-"who": "cap",
-"scene": "search",
-"text": "Tá apitando! Mais perto... mais perto... tá quente!"
-},
-{
-"id": "l12",
-"who": "narr",
-"scene": "found",
-"text": "E o Pipoca tava escondido na mochila laranja, lá no armário!"
-},
-{
-"id": "l13",
-"who": "prof",
-"scene": "mascot",
-"text": "Ele pode ficar! Hoje é o dia do mascote da turma!"
-},
-{
-"id": "l14",
-"who": "narr",
-"scene": "benefits",
-"text": "Ele é pequenininho, vai na coleira, na mochila ou no chaveiro, e apita pelo celular!"
-},
-{
-"id": "l15",
-"who": "narr",
-"scene": "question",
-"text": "E você? Quantos segundos levou pra achar o Pipoca? Comenta aqui!"
-},
-{
-"id": "l16",
-"who": "narr",
-"scene": "teaser",
-"text": "No próximo episódio... é Carnaval! E a Vovó vai aparecer com uma fantasia surpresa..."
-},
-{
-"id": "l17",
-"who": "narr",
-"scene": "cta",
-"text": "Segue a página pra não perder, curte, comenta eu quero, e o localizador tá no link da bio!"
-},
-{
-"id": "l18",
-"who": "cap",
-"scene": "bye",
-"text": "Tchau, tchau, coleguinhas!"
-}
+ {
+  "id": "l01",
+  "who": "narr",
+  "scene": "hook",
+  "text": "Desafio! Ache o Pipoca nessa sala em três segundos! Valendo!"
+ },
+ {
+  "id": "l02",
+  "who": "narr",
+  "scene": "title",
+  "text": "Episódio onze: a volta às aulas!"
+ },
+ {
+  "id": "l03",
+  "who": "cap",
+  "scene": "morning",
+  "text": "Mamãe! Hoje é meu primeiro dia na escola nova!"
+ },
+ {
+  "id": "l04",
+  "who": "narr",
+  "scene": "sneak",
+  "text": "Mas enquanto ela escovava os dentes... alguém entrou escondido na mochila!"
+ },
+ {
+  "id": "l05",
+  "who": "cap",
+  "scene": "arrive",
+  "text": "Uau, que escola linda! Bom dia, professora!"
+ },
+ {
+  "id": "l06",
+  "who": "prof",
+  "scene": "class",
+  "text": "Bom dia, Capivinha! Pode abrir a mochila e pegar o caderno!"
+ },
+ {
+  "id": "l07",
+  "who": "narr",
+  "scene": "chaos",
+  "text": "Mas quando ela abriu a mochila... o Pipoca pulou e saiu correndo!"
+ },
+ {
+  "id": "l08",
+  "who": "cap",
+  "scene": "panic",
+  "text": "Ai não! Cadê o Pipoca? A escola é enorme!"
+ },
+ {
+  "id": "l09",
+  "who": "mom",
+  "scene": "calm",
+  "text": "Calma, filha! Eu coloquei um localizador na coleira dele!"
+ },
+ {
+  "id": "l10",
+  "who": "narr",
+  "scene": "reveal",
+  "text": "Um Localizador Bluetooth! Aperta no celular... e ele apita!"
+ },
+ {
+  "id": "l11",
+  "who": "cap",
+  "scene": "search",
+  "text": "Tá apitando! Mais perto... mais perto... tá quente!"
+ },
+ {
+  "id": "l12",
+  "who": "narr",
+  "scene": "found",
+  "text": "E o Pipoca tava escondido na mochila laranja, lá no armário!"
+ },
+ {
+  "id": "l13",
+  "who": "prof",
+  "scene": "mascot",
+  "text": "Ele pode ficar! Hoje é o dia do mascote da turma!"
+ },
+ {
+  "id": "l14",
+  "who": "narr",
+  "scene": "benefits",
+  "text": "Ele é pequenininho, vai na coleira, na mochila ou no chaveiro, e apita pelo celular!"
+ },
+ {
+  "id": "l15",
+  "who": "narr",
+  "scene": "question",
+  "text": "E você? Quantos segundos levou pra achar o Pipoca? Comenta aqui!"
+ },
+ {
+  "id": "l16",
+  "who": "narr",
+  "scene": "teaser",
+  "text": "No próximo episódio... um acampamento no quintal! Mas no meio da noite, alguma coisa mexe na moita..."
+ },
+ {
+  "id": "l17",
+  "who": "narr",
+  "scene": "cta",
+  "text": "Segue a página pra não perder, curte, comenta eu quero, e o localizador tá no link da bio!"
+ },
+ {
+  "id": "l18",
+  "who": "cap",
+  "scene": "bye",
+  "text": "Tchau, tchau, coleguinhas!"
+ }
 ]
