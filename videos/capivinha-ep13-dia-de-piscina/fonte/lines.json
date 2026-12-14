@@ -1,20 +1,110 @@
 [
-{"id":"l01","who":"narr","scene":"hook","text":"O Pipoca morre de medo de água... Será que ele vai cair na piscina? Assiste até o final!"},
-{"id":"l02","who":"narr","scene":"title","text":"Episódio treze: o dia de piscina!"},
-{"id":"l03","who":"cap","scene":"swim","text":"Oba! Dia de piscina! Já coloquei minha boia de braço!"},
-{"id":"l04","who":"mom","scene":"safe","text":"Isso, filha! E na piscina, sempre com um adulto por perto, tá?"},
-{"id":"l05","who":"vovo","scene":"shade","text":"E a vovó fica aqui na sombrinha, de olho em todo mundo!"},
-{"id":"l06","who":"narr","scene":"edge","text":"Mas o Pipoca foi pra beiradinha... se esticou pra pegar a bolinha... e..."},
-{"id":"l07","who":"narr","scene":"splash","text":"Tchibum! Caiu na parte rasinha!"},
-{"id":"l08","who":"mom","scene":"catch","text":"Peguei! Tá tudo bem, Pipoca!"},
-{"id":"l09","who":"cap","scene":"wet","text":"Ele tá encharcado e bravo! Parece um ratinho!"},
-{"id":"l10","who":"vovo","scene":"towelup","text":"Calma! A vovó trouxe a toalha mágica!"},
-{"id":"l11","who":"narr","scene":"reveal","text":"Uma Toalha de Microfibra! Ela absorve muita água e seca rapidinho!"},
-{"id":"l12","who":"narr","scene":"rub","text":"Esfrega, esfrega... e o Pipoca virou uma bolinha de pelo fofinha!"},
-{"id":"l13","who":"cap","scene":"fluffy","text":"Que fofo! Parece um algodão-doce!"},
-{"id":"l14","who":"narr","scene":"benefits","text":"Ela é levinha, dobra pequenininha e cabe em qualquer bolsa!"},
-{"id":"l15","who":"narr","scene":"question","text":"E o seu bichinho, também odeia água? Comenta uma gotinha aqui embaixo!"},
-{"id":"l16","who":"narr","scene":"teaser","text":"No próximo episódio... festa do pijama na casa da Vovó! Mas tem um segredo escondido no sótão..."},
-{"id":"l17","who":"narr","scene":"cta","text":"Segue a página pra não perder, curte, comenta eu quero, e a toalha tá no link da bio!"},
-{"id":"l18","who":"cap","scene":"bye","text":"Tchau, tchau, coleguinhas!"}
+ {
+  "id": "l01",
+  "who": "narr",
+  "scene": "hook",
+  "text": "O Pipoca morre de medo de água... Será que ele vai cair na piscina? Assiste até o final!"
+ },
+ {
+  "id": "l02",
+  "who": "narr",
+  "scene": "title",
+  "text": "Episódio treze: o dia de piscina!"
+ },
+ {
+  "id": "l03",
+  "who": "cap",
+  "scene": "swim",
+  "text": "Oba! Dia de piscina! Já coloquei minha boia de braço!"
+ },
+ {
+  "id": "l04",
+  "who": "mom",
+  "scene": "safe",
+  "text": "Isso, filha! E na piscina, sempre com um adulto por perto, tá?"
+ },
+ {
+  "id": "l05",
+  "who": "vovo",
+  "scene": "shade",
+  "text": "E a vovó fica aqui na sombrinha, de olho em todo mundo!"
+ },
+ {
+  "id": "l06",
+  "who": "narr",
+  "scene": "edge",
+  "text": "Mas o Pipoca foi pra beiradinha... se esticou pra pegar a bolinha... e..."
+ },
+ {
+  "id": "l07",
+  "who": "narr",
+  "scene": "splash",
+  "text": "Tchibum! Caiu na parte rasinha!"
+ },
+ {
+  "id": "l08",
+  "who": "mom",
+  "scene": "catch",
+  "text": "Peguei! Tá tudo bem, Pipoca!"
+ },
+ {
+  "id": "l09",
+  "who": "cap",
+  "scene": "wet",
+  "text": "Ele tá encharcado e bravo! Parece um ratinho!"
+ },
+ {
+  "id": "l10",
+  "who": "vovo",
+  "scene": "towelup",
+  "text": "Calma! A vovó trouxe a toalha mágica!"
+ },
+ {
+  "id": "l11",
+  "who": "narr",
+  "scene": "reveal",
+  "text": "Uma Toalha de Microfibra! Ela absorve muita água e seca rapidinho!"
+ },
+ {
+  "id": "l12",
+  "who": "narr",
+  "scene": "rub",
+  "text": "Esfrega, esfrega... e o Pipoca virou uma bolinha de pelo fofinha!"
+ },
+ {
+  "id": "l13",
+  "who": "cap",
+  "scene": "fluffy",
+  "text": "Que fofo! Parece um algodão-doce!"
+ },
+ {
+  "id": "l14",
+  "who": "narr",
+  "scene": "benefits",
+  "text": "Ela é levinha, dobra pequenininha e cabe em qualquer bolsa!"
+ },
+ {
+  "id": "l15",
+  "who": "narr",
+  "scene": "question",
+  "text": "E o seu bichinho, também odeia água? Comenta uma gotinha aqui embaixo!"
+ },
+ {
+  "id": "l16",
+  "who": "narr",
+  "scene": "teaser",
+  "text": "No próximo episódio... festa do pijama na casa da Vovó! Mas tem um segredo escondido no sótão..."
+ },
+ {
+  "id": "l17",
+  "who": "narr",
+  "scene": "cta",
+  "text": "Segue a página pra não perder, curte, comenta eu quero, e a toalha tá no link da bio!"
+ },
+ {
+  "id": "l18",
+  "who": "cap",
+  "scene": "bye",
+  "text": "Tchau, tchau, meus coleguinhas!"
+ }
 ]

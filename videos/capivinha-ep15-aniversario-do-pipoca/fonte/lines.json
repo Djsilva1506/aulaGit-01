@@ -1,0 +1,98 @@
+[
+ {
+  "id": "l01",
+  "scene": "hook",
+  "who": "narr",
+  "text": "O bolo do aniversário do Pipoca sumiu! Quem pegou? Chuta nos comentários, e assiste até o final!"
+ },
+ {
+  "id": "l02",
+  "scene": "title",
+  "who": "narr",
+  "text": "Episódio quinze: o aniversário do Pipoca!"
+ },
+ {
+  "id": "l03",
+  "scene": "prep",
+  "who": "cap",
+  "text": "Hoje é o aniversário do Pipoca! Vamos fazer uma festa surpresa!"
+ },
+ {
+  "id": "l04",
+  "scene": "blow",
+  "who": "cap",
+  "text": "Ufa... encher balão cansa muito! Minha bochecha vai estourar!"
+ },
+ {
+  "id": "l05",
+  "scene": "vovo",
+  "who": "vovo",
+  "text": "Calma, netinha! A vovó trouxe uma Bomba Elétrica de Encher Balão!"
+ },
+ {
+  "id": "l06",
+  "scene": "product",
+  "who": "narr",
+  "text": "Um botãozinho, e o balão enche sozinho! Em um minutinho, a sala ficou cheia de balões!"
+ },
+ {
+  "id": "l07",
+  "scene": "gone",
+  "who": "narr",
+  "text": "Mas quando foram buscar o bolo... ele tinha sumido!"
+ },
+ {
+  "id": "l08",
+  "scene": "clue",
+  "who": "cap",
+  "text": "Ei, Pipoca! Você tá com glacê no bigode!"
+ },
+ {
+  "id": "l09",
+  "scene": "twist",
+  "who": "mom",
+  "text": "Calma, gente! Fui eu que guardei o bolo, pra colocar as velinhas!"
+ },
+ {
+  "id": "l10",
+  "scene": "lick",
+  "who": "narr",
+  "text": "O Pipoca só tinha dado uma lambidinha!"
+ },
+ {
+  "id": "l11",
+  "scene": "party",
+  "who": "cap",
+  "text": "Feliz aniversário, Pipoca!"
+ },
+ {
+  "id": "l12",
+  "scene": "benefits",
+  "who": "narr",
+  "text": "Ela enche dois balões de uma vez, é levinha, e ninguém fica cansado!"
+ },
+ {
+  "id": "l13",
+  "scene": "question",
+  "who": "narr",
+  "text": "Quando é o seu aniversário? Comenta o mês aqui embaixo, e marca quem faz aniversário no mesmo mês!"
+ },
+ {
+  "id": "l14",
+  "scene": "teaser",
+  "who": "narr",
+  "text": "No próximo episódio... a Capivinha vai cozinhar com a Vovó! Mas alguma coisa vai dar muito errado..."
+ },
+ {
+  "id": "l15",
+  "scene": "cta",
+  "who": "narr",
+  "text": "Segue a página pra não perder, curte, comenta eu quero, e a bomba de balão tá no link da bio!"
+ },
+ {
+  "id": "l16",
+  "scene": "bye",
+  "who": "cap",
+  "text": "Tchau, tchau, meus coleguinhas!"
+ }
+]
