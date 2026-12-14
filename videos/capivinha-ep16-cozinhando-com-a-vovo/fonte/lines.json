@@ -1,0 +1,104 @@
+[
+ {
+  "id": "l01",
+  "scene": "hook",
+  "who": "narr",
+  "text": "A Capivinha foi ajudar a Vovó na cozinha... e olha no que deu! Fica até o final, que tem a receita!"
+ },
+ {
+  "id": "l02",
+  "scene": "title",
+  "who": "narr",
+  "text": "Episódio dezesseis: cozinhando com a Vovó!"
+ },
+ {
+  "id": "l03",
+  "scene": "teach",
+  "who": "vovo",
+  "text": "Hoje a vovó vai ensinar o bolinho de chuva mais gostoso do mundo!"
+ },
+ {
+  "id": "l04",
+  "scene": "mix",
+  "who": "cap",
+  "text": "Oba! Deixa que eu misturo a farinha!"
+ },
+ {
+  "id": "l05",
+  "scene": "puf",
+  "who": "narr",
+  "text": "Mas ela mexeu com tanta força que... cabum!"
+ },
+ {
+  "id": "l06",
+  "scene": "mess",
+  "who": "mom",
+  "text": "Ai, minha cozinha! Parece que caiu neve aqui dentro!"
+ },
+ {
+  "id": "l07",
+  "scene": "ghost",
+  "who": "narr",
+  "text": "E o Pipoca virou um fantasminha!"
+ },
+ {
+  "id": "l08",
+  "scene": "vovo",
+  "who": "vovo",
+  "text": "Na minha época, era tudo no braço... mas hoje a vovó tem uma Batedeira Portátil!"
+ },
+ {
+  "id": "l09",
+  "scene": "product",
+  "who": "narr",
+  "text": "Um clique, e a massa fica lisinha, sem fazer sujeira!"
+ },
+ {
+  "id": "l10",
+  "scene": "fry",
+  "who": "vovo",
+  "text": "A fritura é só com adulto, tá? Depois, é só passar no açúcar com canela!"
+ },
+ {
+  "id": "l11",
+  "scene": "taste",
+  "who": "cap",
+  "text": "Hum! O melhor bolinho de chuva do mundo!"
+ },
+ {
+  "id": "l12",
+  "scene": "recipe",
+  "who": "narr",
+  "text": "Anota a receita: dois ovos, meia xícara de açúcar, uma xícara de leite, duas de farinha e uma colher de fermento!"
+ },
+ {
+  "id": "l13",
+  "scene": "benefits",
+  "who": "narr",
+  "text": "E a batedeira é levinha, tem várias velocidades e cabe em qualquer gaveta!"
+ },
+ {
+  "id": "l14",
+  "scene": "question",
+  "who": "narr",
+  "text": "E você? Qual comida da sua vó deixa saudade? Comenta aqui, e manda esse vídeo pra ela!"
+ },
+ {
+  "id": "l15",
+  "scene": "teaser",
+  "who": "narr",
+  "text": "No próximo episódio... a viagem de férias da família! E a pergunta que não para: já chegou?"
+ },
+ {
+  "id": "l16",
+  "scene": "cta",
+  "who": "narr",
+  "text": "Segue a página, curte, comenta eu quero, e a batedeira tá no link da bio!"
+ },
+ {
+  "id": "l17",
+  "scene": "bye",
+  "who": "cap",
+  "text": "Tchau, tchau, meus coleguinhas!"
+ }
+]
