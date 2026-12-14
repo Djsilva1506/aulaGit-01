@@ -1,0 +1,104 @@
+[
+ {
+  "id": "l01",
+  "scene": "hook",
+  "who": "narr",
+  "text": "Tem um barulho estranho no sótão da Vovó... Chuta nos comentários o que é! E assiste até o final!"
+ },
+ {
+  "id": "l02",
+  "scene": "title",
+  "who": "narr",
+  "text": "Episódio catorze: a festa do pijama!"
+ },
+ {
+  "id": "l03",
+  "scene": "arrive",
+  "who": "cap",
+  "text": "Oba! Festa do pijama na casa da Vovó! Trouxe meu travesseiro!"
+ },
+ {
+  "id": "l04",
+  "scene": "fort",
+  "who": "vovo",
+  "text": "Que cabaninha linda! A vovó já volta... vou buscar uma surpresa!"
+ },
+ {
+  "id": "l05",
+  "scene": "night",
+  "who": "narr",
+  "text": "Mas aí... poc! poc, poc! Um barulho estranho lá no sótão!"
+ },
+ {
+  "id": "l06",
+  "scene": "scared",
+  "who": "cap",
+  "text": "Mamãe! Será que é um monstro?"
+ },
+ {
+  "id": "l07",
+  "scene": "brave",
+  "who": "mom",
+  "text": "Calma, filha! Vamos ver juntinhas, de mãos dadas."
+ },
+ {
+  "id": "l08",
+  "scene": "climb",
+  "who": "narr",
+  "text": "Subiram a escadinha devagarinho... a portinha rangeu... e..."
+ },
+ {
+  "id": "l09",
+  "scene": "surprise",
+  "who": "vovo",
+  "text": "Surpresa! Cineminha no sótão, com pipoca quentinha!"
+ },
+ {
+  "id": "l10",
+  "scene": "product",
+  "who": "narr",
+  "text": "O barulho era a Pipoqueira Elétrica da Vovó! Faz pipoca sem óleo, rapidinho!"
+ },
+ {
+  "id": "l11",
+  "scene": "gag",
+  "who": "cap",
+  "text": "Pipoca, sai daí! Essa pipoca não é você!"
+ },
+ {
+  "id": "l12",
+  "scene": "chase",
+  "who": "narr",
+  "text": "E o Pipoca tentou pegar todas as pipocas que pulavam!"
+ },
+ {
+  "id": "l13",
+  "scene": "benefits",
+  "who": "narr",
+  "text": "É só colocar o milho, ligar, e a pipoca sai sequinha, sem óleo, direto na tigela!"
+ },
+ {
+  "id": "l14",
+  "scene": "question",
+  "who": "narr",
+  "text": "E você, prefere pipoca doce ou salgada? Comenta aqui, e manda pra quem divide a pipoca com você!"
+ },
+ {
+  "id": "l15",
+  "scene": "teaser",
+  "who": "narr",
+  "text": "No próximo episódio... o aniversário do Pipoca! Mas o bolo sumiu..."
+ },
+ {
+  "id": "l16",
+  "scene": "cta",
+  "who": "narr",
+  "text": "Segue a página pra não perder, curte, comenta eu quero, e a pipoqueira tá no link da bio!"
+ },
+ {
+  "id": "l17",
+  "scene": "bye",
+  "who": "cap",
+  "text": "Boa noite, coleguinhas!"
+ }
+]
